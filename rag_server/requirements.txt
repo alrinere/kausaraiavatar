@@ -1,0 +1,2 @@
+chromadb>=0.4.24
+flask>=3.0.0

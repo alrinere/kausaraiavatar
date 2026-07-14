@@ -1,0 +1,271 @@
+Building AI Avatars: From
+Python to Production
+Program Overview & Learning Journey
+
+Profile
+
+Auyeskhan Alibekov
+Education: B.S. in Software Engineering, Astana IT
+University (2024)
+Professional background: Junior Data Scientist at ISSAI,
+Nazarbayev University. Focus: NLP, LLM fine-tuning
+Contacts: auyeskhan.alibekov@nu.edu.kz, @albkv11
+
+ISSAI
+NAZARBAYEV UNIVERSITY | Institute of Smart Systems and Artificial Intelligence
+
+Overview
+
+Building AI Avatars: From Python to Production
+Program Overview & Learning Journey
+
+Pipeline
+
+Track Highlights
+• Learn Python from zero + build real AI projects
+• Connect LLM, ASR, and TTS into a voice pipeline
+• Conduct a mini-research experiment on prompt engineering
+
+ASR (MangiSoz)
+▼
+
+LLM (Oylan)
+▼
+
+• Deliver a working 3D AI teacher avatar
+• No prior programming experience required
+
+TTS (MangiSoz)
+▼
+
+3D Avatar (Three.js)
+
+ISSAI
+NAZARBAYEV UNIVERSITY | Institute of Smart Systems and Artificial Intelligence
+
+RAG
+
+Overview
+
+ISSAI
+NAZARBAYEV UNIVERSITY | Institute of Smart Systems and Artificial Intelligence
+
+Overview
+
+RAG
+an architecture for
+optimizing the
+performance of an
+artificial intelligence (AI)
+model by connecting it
+with external knowledge
+bases.
+
+ISSAI
+NAZARBAYEV UNIVERSITY | Institute of Smart Systems and Artificial Intelligence
+
+Overview
+When to use RAG:
+
+When your LLM needs to answer
+questions about data it was never
+trained on - private documents,
+real-time updates, or
+domain-specific knowledge.
+Instead of retraining the model, you
+retrieve the relevant context at
+query time and inject it into the
+prompt.
+
+ISSAI
+NAZARBAYEV UNIVERSITY | Institute of Smart Systems and Artificial Intelligence
+
+Course Information
+Format
+In-person lectures and
+workshops twice a week (40
+min).
+Balanced with
+hands-on practice and mentor
+support.
+Teams of 2–3 students.
+6 weeks, 5 days/week.
+
+ISSAI
+NAZARBAYEV UNIVERSITY | Institute of Smart Systems and Artificial Intelligence
+
+Deliverables
+
+Project Focus
+
+Working AI Avatar:
+
+Objective: Build a
+
+voice-interactive 3D avatar in
+
+voice-interactive 3D avatar for
+
+the browser.
+
+Kazakh, Russian, or English.
+
+Mini-Research Report:
+
+Tech Stack: Python, MangiSoz
+
+prompt engineering experiment
+
+ASR/TTS, Oylan LLM, React,
+
+with charts.
+
+Three.js.
+
+Final Presentation:
+
+Impact: AI education tools for
+
+10–15 min live demo + Q&A.
+
+Kazakh-speaking students.
+
+Weeks 1–2
+
+Python Foundations & Voice Pipeline
+
+Week 1: Python Basics
+Introduction to Python and core programming concepts:
+variables, functions, loops, files, JSON.
+Workshop: Build a “Smart Dictionary” that reads/writes
+JSON and translates Kazakh↔Russian.
+By end of week: students write scripts that process text
+and handle structured data.
+
+ISSAI
+NAZARBAYEV UNIVERSITY | Institute of Smart Systems and Artificial Intelligence
+
+Week 2: APIs & AI Systems
+REST APIs, HTTP, JSON, requests library.
+Call MangiSoz ASR, Oylan LLM, MangiSoz TTS
+individually.
+Workshop: Chain all three into one pipeline — the first
+working voice prototype in terminal.
+By end of week: voice → text → response → voice in
+Python.
+
+Week 3
+
+Prompt Engineering & Mini-Research
+
+Prompt Engineering
+
+How to control LLM behavior through system prompts,
+few-shot examples, temperature.
+Focus: Building different AI “personalities” — strict math
+teacher, friendly tutor, museum guide.
+Practical patterns: role, format, constraints.
+
+ISSAI
+NAZARBAYEV UNIVERSITY | Institute of Smart Systems and Artificial Intelligence
+
+Research Experiment
+Teams design and run a structured experiment:
+10 test questions × 3–5 prompt variants.
+Measure latency and answer quality.
+Visualize results with Matplotlib.
+Write a 2–3 page mini-report with charts and
+conclusions.
+
+Week 4
+
+Web Interface & 3D Avatar
+
+Web Fundamentals
+
+HTML, CSS, JavaScript — how the web works.
+React basics: components, state, hooks.
+Workshop: Build a simple web chat that calls Oylan API
+and displays responses.
+First working web interface.
+
+ISSAI
+NAZARBAYEV UNIVERSITY | Institute of Smart Systems and Artificial Intelligence
+
+3D Avatar Integration
+Three.js, GLB models, morph targets, visemes.
+How lip-sync works: TTS audio → mouth movement.
+Integration: connect ASR → LLM → TTS pipeline to a
+3D avatar in the browser.
+By end of week: working avatar that hears, thinks, and
+speaks.
+
+Weeks 5–6
+
+Capstone Project & Showcase
+
+Your Own AI Teacher
+Each team creates a unique AI avatar teacher:
+
+Final Showcase
+Presentation
+
+10–15 min: architecture, live
+demo, Q&A
+
+Mini-Report
+
+Research on prompt engineering
+with charts
+
+Demo Video
+
+Recorded working conversation
+with avatar
+
+Code on GitHub
+
+Full project source code +
+documentation
+
+• Math tutor that explains step by step
+• Kazakh language coach for beginners
+• Science guide for curious questions
+• History teacher for exam prep
+Custom prompt, avatar, voice, environment.
+Cross-team user testing for feedback.
+
+ISSAI
+NAZARBAYEV UNIVERSITY | Institute of Smart Systems and Artificial Intelligence
+
+Conclusion
+
+✓
+
+★
+
+↑
+
+What Students Achieve
+
+Skills Gained
+
+Next Steps
+
+Python skills, working AI avatar,
+first research experience, and a
+project built from scratch.
+
+ISSAI
+NAZARBAYEV UNIVERSITY | Institute of Smart Systems and Artificial Intelligence
+
+Programming, API integration,
+prompt engineering, 3D
+development, research
+methodology, presentation.
+
+Expand to more languages and
+subjects. Career paths: ML, NLP,
+web dev, product management.
+
+

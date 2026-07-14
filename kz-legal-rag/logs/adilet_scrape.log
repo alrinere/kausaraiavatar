@@ -1,0 +1,228 @@
+2026-07-10 11:40:28,152 INFO existing processed records: 0
+2026-07-10 11:40:28,152 INFO === K940001000_ (Гражданский кодекс РК (Общая часть)) ===
+2026-07-10 11:40:28,152 INFO GET https://adilet.zan.kz/rus/docs/K940001000_
+2026-07-10 11:40:30,365 INFO parsed ru/K940001000_ -> 424 articles
+2026-07-10 11:40:30,370 INFO GET https://adilet.zan.kz/kaz/docs/K940001000_
+2026-07-10 11:40:31,919 ERROR suspicious body length=633601 for https://adilet.zan.kz/kaz/docs/K940001000_
+2026-07-10 11:40:31,919 WARNING skip kk/K940001000_: no body
+2026-07-10 11:40:31,920 INFO === K990000409_ (Гражданский кодекс РК (Особенная часть)) ===
+2026-07-10 11:40:31,920 INFO GET https://adilet.zan.kz/rus/docs/K990000409_
+2026-07-10 11:40:33,234 INFO parsed ru/K990000409_ -> 744 articles
+2026-07-10 11:40:33,241 INFO GET https://adilet.zan.kz/kaz/docs/K990000409_
+2026-07-10 11:40:34,555 ERROR suspicious body length=899056 for https://adilet.zan.kz/kaz/docs/K990000409_
+2026-07-10 11:40:34,555 WARNING skip kk/K990000409_: no body
+2026-07-10 11:40:34,556 INFO === K1500000414 (Трудовой кодекс РК) ===
+2026-07-10 11:40:34,556 INFO GET https://adilet.zan.kz/rus/docs/K1500000414
+2026-07-10 11:40:35,791 INFO parsed ru/K1500000414 -> 222 articles
+2026-07-10 11:40:35,795 INFO GET https://adilet.zan.kz/kaz/docs/K1500000414
+2026-07-10 11:40:37,531 ERROR suspicious body length=641528 for https://adilet.zan.kz/kaz/docs/K1500000414
+2026-07-10 11:40:37,532 WARNING skip kk/K1500000414: no body
+2026-07-10 11:40:37,532 INFO === K2500000214 (Налоговый кодекс РК) ===
+2026-07-10 11:40:37,532 INFO GET https://adilet.zan.kz/rus/docs/K2500000214
+2026-07-10 11:40:40,043 INFO parsed ru/K2500000214 -> 848 articles
+2026-07-10 11:40:40,059 INFO GET https://adilet.zan.kz/kaz/docs/K2500000214
+2026-07-10 11:40:41,738 ERROR suspicious body length=3212064 for https://adilet.zan.kz/kaz/docs/K2500000214
+2026-07-10 11:40:41,738 WARNING skip kk/K2500000214: no body
+2026-07-10 11:40:41,738 INFO === K1400000235 (Кодекс РК об административных правонарушениях) ===
+2026-07-10 11:40:41,738 INFO GET https://adilet.zan.kz/rus/docs/K1400000235
+2026-07-10 11:40:43,423 INFO parsed ru/K1400000235 -> 1071 articles
+2026-07-10 11:40:43,437 INFO GET https://adilet.zan.kz/kaz/docs/K1400000235
+2026-07-10 11:40:44,852 ERROR suspicious body length=2547466 for https://adilet.zan.kz/kaz/docs/K1400000235
+2026-07-10 11:40:44,852 WARNING skip kk/K1400000235: no body
+2026-07-10 11:40:44,852 INFO === K1400000226 (Уголовный кодекс РК) ===
+2026-07-10 11:40:44,853 INFO GET https://adilet.zan.kz/rus/docs/K1400000226
+2026-07-10 11:40:47,039 INFO parsed ru/K1400000226 -> 503 articles
+2026-07-10 11:40:47,045 INFO GET https://adilet.zan.kz/kaz/docs/K1400000226
+2026-07-10 11:40:48,333 ERROR suspicious body length=1169070 for https://adilet.zan.kz/kaz/docs/K1400000226
+2026-07-10 11:40:48,333 WARNING skip kk/K1400000226: no body
+2026-07-10 11:40:48,334 INFO === K1500000375 (Предпринимательский кодекс РК) ===
+2026-07-10 11:40:48,334 INFO GET https://adilet.zan.kz/rus/docs/K1500000375
+2026-07-10 11:40:50,388 INFO parsed ru/K1500000375 -> 376 articles
+2026-07-10 11:40:50,394 INFO GET https://adilet.zan.kz/kaz/docs/K1500000375
+2026-07-10 11:40:52,272 ERROR suspicious body length=1083297 for https://adilet.zan.kz/kaz/docs/K1500000375
+2026-07-10 11:40:52,273 WARNING skip kk/K1500000375: no body
+2026-07-10 11:40:52,273 INFO === K2300000224 (Социальный кодекс РК) ===
+2026-07-10 11:40:52,273 INFO GET https://adilet.zan.kz/rus/docs/K2300000224
+2026-07-10 11:40:54,412 INFO parsed ru/K2300000224 -> 272 articles
+2026-07-10 11:40:54,417 INFO GET https://adilet.zan.kz/kaz/docs/K2300000224
+2026-07-10 11:40:55,769 ERROR suspicious body length=1012228 for https://adilet.zan.kz/kaz/docs/K2300000224
+2026-07-10 11:40:55,771 WARNING skip kk/K2300000224: no body
+2026-07-10 11:40:55,771 INFO === K1500000377 (Гражданский процессуальный кодекс РК) ===
+2026-07-10 11:40:55,771 INFO GET https://adilet.zan.kz/rus/docs/K1500000377
+2026-07-10 11:40:57,477 INFO parsed ru/K1500000377 -> 490 articles
+2026-07-10 11:40:57,502 INFO GET https://adilet.zan.kz/kaz/docs/K1500000377
+2026-07-10 11:40:59,218 ERROR suspicious body length=879536 for https://adilet.zan.kz/kaz/docs/K1500000377
+2026-07-10 11:40:59,218 WARNING skip kk/K1500000377: no body
+2026-07-10 11:40:59,219 INFO === Z2400000106 (Закон РК "О государственных закупках") ===
+2026-07-10 11:40:59,219 INFO GET https://adilet.zan.kz/rus/docs/Z2400000106
+2026-07-10 11:41:00,608 INFO parsed ru/Z2400000106 -> 29 articles
+2026-07-10 11:41:00,616 INFO GET https://adilet.zan.kz/kaz/docs/Z2400000106
+2026-07-10 11:41:02,122 ERROR suspicious body length=177711 for https://adilet.zan.kz/kaz/docs/Z2400000106
+2026-07-10 11:41:02,123 WARNING skip kk/Z2400000106: no body
+2026-07-10 11:41:02,123 INFO done; wrote 4979 new article records to /Users/makbuk/Downloads/small_llm_avatar-main/kz-legal-rag/data/processed/laws.jsonl
+2026-07-10 11:41:32,767 INFO existing processed records: 4979
+2026-07-10 11:41:32,768 INFO === K940001000_ (Гражданский кодекс РК (Общая часть)) ===
+2026-07-10 11:41:32,768 INFO cache hit ru/K940001000_
+2026-07-10 11:41:32,847 INFO parsed ru/K940001000_ -> 424 articles
+2026-07-10 11:41:32,847 INFO GET https://adilet.zan.kz/kaz/docs/K940001000_
+2026-07-10 11:41:34,443 INFO parsed kk/K940001000_ -> 423 articles
+2026-07-10 11:41:34,448 INFO === K990000409_ (Гражданский кодекс РК (Особенная часть)) ===
+2026-07-10 11:41:34,448 INFO cache hit ru/K990000409_
+2026-07-10 11:41:34,556 INFO parsed ru/K990000409_ -> 744 articles
+2026-07-10 11:41:34,557 INFO GET https://adilet.zan.kz/kaz/docs/K990000409_
+2026-07-10 11:41:36,154 INFO parsed kk/K990000409_ -> 739 articles
+2026-07-10 11:41:36,163 INFO === K1500000414 (Трудовой кодекс РК) ===
+2026-07-10 11:41:36,163 INFO cache hit ru/K1500000414
+2026-07-10 11:41:36,239 INFO parsed ru/K1500000414 -> 222 articles
+2026-07-10 11:41:36,240 INFO GET https://adilet.zan.kz/kaz/docs/K1500000414
+2026-07-10 11:41:37,867 INFO parsed kk/K1500000414 -> 222 articles
+2026-07-10 11:41:37,871 INFO === K2500000214 (Налоговый кодекс РК) ===
+2026-07-10 11:41:37,871 INFO cache hit ru/K2500000214
+2026-07-10 11:41:38,353 INFO parsed ru/K2500000214 -> 848 articles
+2026-07-10 11:41:38,353 INFO GET https://adilet.zan.kz/kaz/docs/K2500000214
+2026-07-10 11:41:40,153 INFO parsed kk/K2500000214 -> 848 articles
+2026-07-10 11:41:40,170 INFO === K1400000235 (Кодекс РК об административных правонарушениях) ===
+2026-07-10 11:41:40,170 INFO cache hit ru/K1400000235
+2026-07-10 11:41:40,482 INFO parsed ru/K1400000235 -> 1071 articles
+2026-07-10 11:41:40,483 INFO GET https://adilet.zan.kz/kaz/docs/K1400000235
+2026-07-10 11:41:42,854 INFO parsed kk/K1400000235 -> 1074 articles
+2026-07-10 11:41:42,873 INFO === K1400000226 (Уголовный кодекс РК) ===
+2026-07-10 11:41:42,873 INFO cache hit ru/K1400000226
+2026-07-10 11:41:43,054 INFO parsed ru/K1400000226 -> 503 articles
+2026-07-10 11:41:43,054 INFO GET https://adilet.zan.kz/kaz/docs/K1400000226
+2026-07-10 11:41:45,041 INFO parsed kk/K1400000226 -> 501 articles
+2026-07-10 11:41:45,049 INFO === K1500000375 (Предпринимательский кодекс РК) ===
+2026-07-10 11:41:45,050 INFO cache hit ru/K1500000375
+2026-07-10 11:41:45,177 INFO parsed ru/K1500000375 -> 376 articles
+2026-07-10 11:41:45,178 INFO GET https://adilet.zan.kz/kaz/docs/K1500000375
+2026-07-10 11:41:47,272 INFO parsed kk/K1500000375 -> 379 articles
+2026-07-10 11:41:47,278 INFO === K2300000224 (Социальный кодекс РК) ===
+2026-07-10 11:41:47,278 INFO cache hit ru/K2300000224
+2026-07-10 11:41:47,449 INFO parsed ru/K2300000224 -> 272 articles
+2026-07-10 11:41:47,450 INFO GET https://adilet.zan.kz/kaz/docs/K2300000224
+2026-07-10 11:41:49,358 INFO parsed kk/K2300000224 -> 269 articles
+2026-07-10 11:41:49,364 INFO === K1500000377 (Гражданский процессуальный кодекс РК) ===
+2026-07-10 11:41:49,364 INFO cache hit ru/K1500000377
+2026-07-10 11:41:49,466 INFO parsed ru/K1500000377 -> 490 articles
+2026-07-10 11:41:49,467 INFO GET https://adilet.zan.kz/kaz/docs/K1500000377
+2026-07-10 11:41:51,155 INFO parsed kk/K1500000377 -> 489 articles
+2026-07-10 11:41:51,161 INFO === Z2400000106 (Закон РК "О государственных закупках") ===
+2026-07-10 11:41:51,161 INFO cache hit ru/Z2400000106
+2026-07-10 11:41:51,180 INFO parsed ru/Z2400000106 -> 29 articles
+2026-07-10 11:41:51,180 INFO GET https://adilet.zan.kz/kaz/docs/Z2400000106
+2026-07-10 11:41:52,672 INFO parsed kk/Z2400000106 -> 29 articles
+2026-07-10 11:41:52,675 INFO done; wrote 4973 new article records to /Users/makbuk/Downloads/small_llm_avatar-main/kz-legal-rag/data/processed/laws.jsonl
+2026-07-10 12:07:25,281 INFO existing processed records: 9952
+2026-07-10 12:07:25,281 INFO === K940001000_ (Гражданский кодекс РК (Общая часть)) ===
+2026-07-10 12:07:25,281 INFO cache hit ru/K940001000_
+2026-07-10 12:07:25,362 INFO parsed ru/K940001000_ -> 424 articles
+2026-07-10 12:07:25,362 INFO cache hit kk/K940001000_
+2026-07-10 12:07:25,437 INFO parsed kk/K940001000_ -> 423 articles
+2026-07-10 12:07:25,438 INFO === K990000409_ (Гражданский кодекс РК (Особенная часть)) ===
+2026-07-10 12:07:25,438 INFO cache hit ru/K990000409_
+2026-07-10 12:07:25,548 INFO parsed ru/K990000409_ -> 744 articles
+2026-07-10 12:07:25,548 INFO cache hit kk/K990000409_
+2026-07-10 12:07:25,651 INFO parsed kk/K990000409_ -> 739 articles
+2026-07-10 12:07:25,652 INFO === K1500000414 (Трудовой кодекс РК) ===
+2026-07-10 12:07:25,652 INFO cache hit ru/K1500000414
+2026-07-10 12:07:25,725 INFO parsed ru/K1500000414 -> 222 articles
+2026-07-10 12:07:25,725 INFO cache hit kk/K1500000414
+2026-07-10 12:07:25,804 INFO parsed kk/K1500000414 -> 222 articles
+2026-07-10 12:07:25,805 INFO === K2500000214 (Налоговый кодекс РК) ===
+2026-07-10 12:07:25,805 INFO cache hit ru/K2500000214
+2026-07-10 12:07:26,277 INFO parsed ru/K2500000214 -> 848 articles
+2026-07-10 12:07:26,278 INFO cache hit kk/K2500000214
+2026-07-10 12:07:26,706 INFO parsed kk/K2500000214 -> 848 articles
+2026-07-10 12:07:26,707 INFO === K1400000235 (Кодекс РК об административных правонарушениях) ===
+2026-07-10 12:07:26,707 INFO cache hit ru/K1400000235
+2026-07-10 12:07:27,018 INFO parsed ru/K1400000235 -> 1071 articles
+2026-07-10 12:07:27,019 INFO cache hit kk/K1400000235
+2026-07-10 12:07:27,385 INFO parsed kk/K1400000235 -> 1074 articles
+2026-07-10 12:07:27,386 INFO === K1400000226 (Уголовный кодекс РК) ===
+2026-07-10 12:07:27,386 INFO cache hit ru/K1400000226
+2026-07-10 12:07:27,520 INFO parsed ru/K1400000226 -> 503 articles
+2026-07-10 12:07:27,520 INFO cache hit kk/K1400000226
+2026-07-10 12:07:27,654 INFO parsed kk/K1400000226 -> 501 articles
+2026-07-10 12:07:27,654 INFO === K1500000375 (Предпринимательский кодекс РК) ===
+2026-07-10 12:07:27,654 INFO cache hit ru/K1500000375
+2026-07-10 12:07:27,774 INFO parsed ru/K1500000375 -> 376 articles
+2026-07-10 12:07:27,774 INFO cache hit kk/K1500000375
+2026-07-10 12:07:27,920 INFO parsed kk/K1500000375 -> 379 articles
+2026-07-10 12:07:27,920 INFO === K2300000224 (Социальный кодекс РК) ===
+2026-07-10 12:07:27,920 INFO cache hit ru/K2300000224
+2026-07-10 12:07:28,089 INFO parsed ru/K2300000224 -> 272 articles
+2026-07-10 12:07:28,090 INFO cache hit kk/K2300000224
+2026-07-10 12:07:28,197 INFO parsed kk/K2300000224 -> 269 articles
+2026-07-10 12:07:28,197 INFO === K2600000255 (Цифровой кодекс РК) ===
+2026-07-10 12:07:28,197 INFO GET https://adilet.zan.kz/rus/docs/K2600000255
+2026-07-10 12:07:29,327 INFO parsed ru/K2600000255 -> 106 articles
+2026-07-10 12:07:29,329 INFO GET https://adilet.zan.kz/kaz/docs/K2600000255
+2026-07-10 12:07:31,337 INFO parsed kk/K2600000255 -> 106 articles
+2026-07-10 12:07:31,339 INFO === K1500000377 (Гражданский процессуальный кодекс РК) ===
+2026-07-10 12:07:31,339 INFO cache hit ru/K1500000377
+2026-07-10 12:07:31,453 INFO parsed ru/K1500000377 -> 490 articles
+2026-07-10 12:07:31,453 INFO cache hit kk/K1500000377
+2026-07-10 12:07:31,554 INFO parsed kk/K1500000377 -> 489 articles
+2026-07-10 12:07:31,554 INFO === Z2400000106 (Закон РК "О государственных закупках") ===
+2026-07-10 12:07:31,555 INFO cache hit ru/Z2400000106
+2026-07-10 12:07:31,574 INFO parsed ru/Z2400000106 -> 29 articles
+2026-07-10 12:07:31,574 INFO cache hit kk/Z2400000106
+2026-07-10 12:07:31,592 INFO parsed kk/Z2400000106 -> 29 articles
+2026-07-10 12:07:31,592 INFO done; wrote 212 new article records to /Users/makbuk/Downloads/small_llm_avatar-main/kz-legal-rag/data/processed/laws.jsonl
+2026-07-10 14:58:54,965 INFO existing processed records: 0
+2026-07-10 14:58:54,965 INFO === K940001000_ (Гражданский кодекс РК (Общая часть)) ===
+2026-07-10 14:58:54,965 INFO cache hit ru/K940001000_
+2026-07-10 14:58:55,067 INFO parsed ru/K940001000_ -> 424 articles
+2026-07-10 14:58:55,073 INFO cache hit kk/K940001000_
+2026-07-10 14:58:55,163 INFO parsed kk/K940001000_ -> 423 articles
+2026-07-10 14:58:55,168 INFO === K990000409_ (Гражданский кодекс РК (Особенная часть)) ===
+2026-07-10 14:58:55,168 INFO cache hit ru/K990000409_
+2026-07-10 14:58:55,306 INFO parsed ru/K990000409_ -> 744 articles
+2026-07-10 14:58:55,314 INFO cache hit kk/K990000409_
+2026-07-10 14:58:55,442 INFO parsed kk/K990000409_ -> 739 articles
+2026-07-10 14:58:55,450 INFO === K1500000414 (Трудовой кодекс РК) ===
+2026-07-10 14:58:55,451 INFO cache hit ru/K1500000414
+2026-07-10 14:58:55,539 INFO parsed ru/K1500000414 -> 222 articles
+2026-07-10 14:58:55,543 INFO cache hit kk/K1500000414
+2026-07-10 14:58:55,675 INFO parsed kk/K1500000414 -> 222 articles
+2026-07-10 14:58:55,678 INFO === K2500000214 (Налоговый кодекс РК) ===
+2026-07-10 14:58:55,678 INFO cache hit ru/K2500000214
+2026-07-10 14:58:56,237 INFO parsed ru/K2500000214 -> 848 articles
+2026-07-10 14:58:56,254 INFO cache hit kk/K2500000214
+2026-07-10 14:58:56,817 INFO parsed kk/K2500000214 -> 848 articles
+2026-07-10 14:58:56,836 INFO === K1400000235 (Кодекс РК об административных правонарушениях) ===
+2026-07-10 14:58:56,836 INFO cache hit ru/K1400000235
+2026-07-10 14:58:57,251 INFO parsed ru/K1400000235 -> 1071 articles
+2026-07-10 14:58:57,266 INFO cache hit kk/K1400000235
+2026-07-10 14:58:57,632 INFO parsed kk/K1400000235 -> 1074 articles
+2026-07-10 14:58:57,646 INFO === K1400000226 (Уголовный кодекс РК) ===
+2026-07-10 14:58:57,646 INFO cache hit ru/K1400000226
+2026-07-10 14:58:57,865 INFO parsed ru/K1400000226 -> 503 articles
+2026-07-10 14:58:57,873 INFO cache hit kk/K1400000226
+2026-07-10 14:58:58,101 INFO parsed kk/K1400000226 -> 501 articles
+2026-07-10 14:58:58,108 INFO === K1500000375 (Предпринимательский кодекс РК) ===
+2026-07-10 14:58:58,108 INFO cache hit ru/K1500000375
+2026-07-10 14:58:58,257 INFO parsed ru/K1500000375 -> 376 articles
+2026-07-10 14:58:58,262 INFO cache hit kk/K1500000375
+2026-07-10 14:58:58,412 INFO parsed kk/K1500000375 -> 379 articles
+2026-07-10 14:58:58,419 INFO === K2300000224 (Социальный кодекс РК) ===
+2026-07-10 14:58:58,419 INFO cache hit ru/K2300000224
+2026-07-10 14:58:58,544 INFO parsed ru/K2300000224 -> 272 articles
+2026-07-10 14:58:58,549 INFO cache hit kk/K2300000224
+2026-07-10 14:58:58,684 INFO parsed kk/K2300000224 -> 269 articles
+2026-07-10 14:58:58,688 INFO === K2600000255 (Цифровой кодекс РК) ===
+2026-07-10 14:58:58,689 INFO cache hit ru/K2600000255
+2026-07-10 14:58:58,763 INFO parsed ru/K2600000255 -> 106 articles
+2026-07-10 14:58:58,766 INFO cache hit kk/K2600000255
+2026-07-10 14:58:58,792 INFO parsed kk/K2600000255 -> 106 articles
+2026-07-10 14:58:58,794 INFO === K1500000377 (Гражданский процессуальный кодекс РК) ===
+2026-07-10 14:58:58,794 INFO cache hit ru/K1500000377
+2026-07-10 14:58:58,917 INFO parsed ru/K1500000377 -> 490 articles
+2026-07-10 14:58:58,923 INFO cache hit kk/K1500000377
+2026-07-10 14:58:59,047 INFO parsed kk/K1500000377 -> 489 articles
+2026-07-10 14:58:59,053 INFO === Z2400000106 (Закон РК "О государственных закупках") ===
+2026-07-10 14:58:59,053 INFO cache hit ru/Z2400000106
+2026-07-10 14:58:59,075 INFO parsed ru/Z2400000106 -> 29 articles
+2026-07-10 14:58:59,076 INFO cache hit kk/Z2400000106
+2026-07-10 14:58:59,100 INFO parsed kk/Z2400000106 -> 29 articles
+2026-07-10 14:58:59,101 INFO done; wrote 10164 new article records to /Users/makbuk/Downloads/small_llm_avatar-main/kz-legal-rag/data/processed/laws.jsonl

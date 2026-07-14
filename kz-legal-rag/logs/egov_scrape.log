@@ -1,0 +1,374 @@
+2026-07-10 11:42:27,450 INFO GET https://egov.kz/sitemap.xml
+2026-07-10 11:42:29,139 INFO sitemap yielded 1681 service URLs
+2026-07-10 11:42:29,141 INFO already processed: 0 records
+2026-07-10 11:42:29,141 INFO === lang=ru services=100 ===
+2026-07-10 11:42:36,319 WARNING 404 https://egov.kz/cms/ru/services/pass550_adgs
+2026-07-10 11:43:15,682 INFO progress lang=ru 25/100
+2026-07-10 11:43:38,441 WARNING 404 https://egov.kz/cms/ru/services/pass163-2_mz
+2026-07-10 11:44:00,772 INFO progress lang=ru 50/100
+2026-07-10 11:44:46,639 INFO progress lang=ru 75/100
+2026-07-10 11:44:49,579 WARNING 404 https://egov.kz/cms/ru/services/pass43_mks
+2026-07-10 11:45:31,493 INFO progress lang=ru 100/100
+2026-07-10 11:45:31,493 INFO === lang=kk services=100 ===
+2026-07-10 11:45:38,774 WARNING 404 https://egov.kz/cms/kk/services/pass550_adgs
+2026-07-10 11:46:22,214 INFO progress lang=kk 25/100
+2026-07-10 11:46:43,425 WARNING 404 https://egov.kz/cms/kk/services/pass163-2_mz
+2026-07-10 11:47:10,988 INFO progress lang=kk 50/100
+2026-07-10 11:48:04,966 INFO progress lang=kk 75/100
+2026-07-10 11:48:08,804 WARNING 404 https://egov.kz/cms/kk/services/pass43_mks
+2026-07-10 11:48:56,500 INFO progress lang=kk 100/100
+2026-07-10 11:48:56,500 INFO done; wrote 194 new service records to /Users/makbuk/Downloads/small_llm_avatar-main/kz-legal-rag/data/processed/egov_services.jsonl
+2026-07-10 11:53:27,234 INFO sitemap yielded 1681 service URLs
+2026-07-10 11:53:27,234 INFO already processed: 0 records
+2026-07-10 11:53:27,234 INFO === lang=ru services=100 ===
+2026-07-10 11:53:28,945 WARNING 404 https://egov.kz/cms/ru/services/pass550_adgs
+2026-07-10 11:53:29,133 INFO progress lang=ru 25/100
+2026-07-10 11:53:30,901 WARNING 404 https://egov.kz/cms/ru/services/pass163-2_mz
+2026-07-10 11:53:31,006 INFO progress lang=ru 50/100
+2026-07-10 11:53:31,175 INFO progress lang=ru 75/100
+2026-07-10 11:53:33,320 WARNING 404 https://egov.kz/cms/ru/services/pass43_mks
+2026-07-10 11:53:33,551 INFO progress lang=ru 100/100
+2026-07-10 11:53:33,551 INFO === lang=kk services=100 ===
+2026-07-10 11:53:35,601 WARNING 404 https://egov.kz/cms/kk/services/pass550_adgs
+2026-07-10 11:53:35,765 INFO progress lang=kk 25/100
+2026-07-10 11:53:36,974 WARNING 404 https://egov.kz/cms/kk/services/pass163-2_mz
+2026-07-10 11:53:37,091 INFO progress lang=kk 50/100
+2026-07-10 11:53:37,240 INFO progress lang=kk 75/100
+2026-07-10 11:53:39,279 WARNING 404 https://egov.kz/cms/kk/services/pass43_mks
+2026-07-10 11:53:39,509 INFO progress lang=kk 100/100
+2026-07-10 11:53:39,509 INFO done; wrote 194 new service records to /Users/makbuk/Downloads/small_llm_avatar-main/kz-legal-rag/data/processed/egov_services.jsonl
+2026-07-10 11:55:10,213 INFO sitemap yielded 1681 service URLs
+2026-07-10 11:55:10,214 INFO already processed: 0 records
+2026-07-10 11:55:10,214 INFO === lang=ru services=100 ===
+2026-07-10 11:55:11,547 WARNING 404 https://egov.kz/cms/ru/services/pass550_adgs
+2026-07-10 11:55:11,712 INFO progress lang=ru 25/100
+2026-07-10 11:55:13,883 WARNING 404 https://egov.kz/cms/ru/services/pass163-2_mz
+2026-07-10 11:55:13,991 INFO progress lang=ru 50/100
+2026-07-10 11:55:14,159 INFO progress lang=ru 75/100
+2026-07-10 11:55:15,471 WARNING 404 https://egov.kz/cms/ru/services/pass43_mks
+2026-07-10 11:55:15,702 INFO progress lang=ru 100/100
+2026-07-10 11:55:15,702 INFO === lang=kk services=100 ===
+2026-07-10 11:55:17,246 WARNING 404 https://egov.kz/cms/kk/services/pass550_adgs
+2026-07-10 11:55:17,405 INFO progress lang=kk 25/100
+2026-07-10 11:55:19,426 WARNING 404 https://egov.kz/cms/kk/services/pass163-2_mz
+2026-07-10 11:55:19,545 INFO progress lang=kk 50/100
+2026-07-10 11:55:19,699 INFO progress lang=kk 75/100
+2026-07-10 11:55:20,943 WARNING 404 https://egov.kz/cms/kk/services/pass43_mks
+2026-07-10 11:55:21,177 INFO progress lang=kk 100/100
+2026-07-10 11:55:21,177 INFO done; wrote 194 new service records to /Users/makbuk/Downloads/small_llm_avatar-main/kz-legal-rag/data/processed/egov_services.jsonl
+2026-07-10 12:03:39,625 INFO sitemap yielded 1681 service URLs
+2026-07-10 12:03:39,628 INFO already processed: 194 records
+2026-07-10 12:03:39,628 INFO === lang=ru services=840 ===
+2026-07-10 12:03:41,154 WARNING 404 https://egov.kz/cms/ru/services/pass550_adgs
+2026-07-10 12:03:43,344 WARNING 404 https://egov.kz/cms/ru/services/pass163-2_mz
+2026-07-10 12:03:45,089 WARNING 404 https://egov.kz/cms/ru/services/pass43_mks
+2026-07-10 12:04:29,740 INFO progress lang=ru 125/840
+2026-07-10 12:04:58,683 WARNING 404 https://egov.kz/cms/ru/services/pass095_msh
+2026-07-10 12:05:15,544 INFO progress lang=ru 150/840
+2026-07-10 12:05:56,089 INFO progress lang=ru 175/840
+2026-07-10 12:06:41,495 INFO progress lang=ru 200/840
+2026-07-10 12:07:26,370 INFO progress lang=ru 225/840
+2026-07-10 12:08:11,310 INFO progress lang=ru 250/840
+2026-07-10 12:08:55,827 INFO progress lang=ru 275/840
+2026-07-10 12:09:42,353 INFO progress lang=ru 300/840
+2026-07-10 12:10:25,236 INFO progress lang=ru 325/840
+2026-07-10 12:11:11,281 INFO progress lang=ru 350/840
+2026-07-10 12:11:55,620 INFO progress lang=ru 375/840
+2026-07-10 12:12:26,657 WARNING 404 https://egov.kz/cms/ru/services/pass086_mtk
+2026-07-10 12:12:39,961 INFO progress lang=ru 400/840
+2026-07-10 12:13:14,577 WARNING 404 https://egov.kz/cms/ru/services/pass305_miir
+2026-07-10 12:13:25,337 INFO progress lang=ru 425/840
+2026-07-10 12:13:30,051 WARNING 404 https://egov.kz/cms/ru/services/pass_608_mks
+2026-07-10 12:14:10,738 INFO progress lang=ru 450/840
+2026-07-10 12:14:56,741 INFO progress lang=ru 475/840
+2026-07-10 12:15:44,894 INFO progress lang=ru 500/840
+2026-07-10 12:16:33,063 INFO progress lang=ru 525/840
+2026-07-10 12:17:19,171 INFO progress lang=ru 550/840
+2026-07-10 12:17:57,340 WARNING 404 https://egov.kz/cms/ru/services/pass_350_msh
+2026-07-10 12:18:03,949 INFO progress lang=ru 575/840
+2026-07-10 12:18:47,856 INFO progress lang=ru 600/840
+2026-07-10 12:18:54,230 WARNING 404 https://egov.kz/cms/ru/services/pass_me449-3
+2026-07-10 12:19:31,531 WARNING 404 https://egov.kz/cms/ru/services/info_zalog_reestr
+2026-07-10 12:19:35,143 INFO progress lang=ru 625/840
+2026-07-10 12:20:19,528 INFO progress lang=ru 650/840
+2026-07-10 12:20:28,905 WARNING 404 https://egov.kz/cms/ru/services/epay035_gp
+2026-07-10 12:20:35,711 WARNING 404 https://egov.kz/cms/ru/services/epay032_gp
+2026-07-10 12:20:39,148 WARNING empty parse for https://egov.kz/cms/ru/services/water_transport/pass93_miir
+2026-07-10 12:20:44,757 WARNING empty parse for https://egov.kz/cms/ru/services/forestry/pass288_msh
+2026-07-10 12:20:47,255 WARNING 404 https://egov.kz/cms/ru/services/epay036_gp
+2026-07-10 12:20:50,420 WARNING 404 https://egov.kz/cms/ru/services/forestry/pass304_msh
+2026-07-10 12:20:52,475 WARNING 404 https://egov.kz/cms/ru/services/agripass_397_msh
+2026-07-10 12:21:05,076 INFO progress lang=ru 675/840
+2026-07-10 12:21:09,376 WARNING empty parse for https://egov.kz/cms/ru/services/guardianship/pass77_mon
+2026-07-10 12:21:14,649 WARNING empty parse for https://egov.kz/cms/ru/services/veterinary_control/pass406-4_msh
+2026-07-10 12:21:19,630 WARNING 404 https://egov.kz/cms/ru/services/ecology/322_pass_msh
+2026-07-10 12:21:22,504 WARNING 404 https://egov.kz/cms/ru/services/Farmacevtikalyk-onimge-sertifikat-beru
+2026-07-10 12:21:25,238 WARNING 404 https://egov.kz/cms/ru/services/Transfer-of-the-child-children-for-upbringing-to-the-foster-family-and-the-appointment-of-payment-of-cash-for-their-maintenance-
+2026-07-10 12:21:27,361 WARNING empty parse for https://egov.kz/cms/ru/services/guardianship/pass62-4_mon
+2026-07-10 12:21:29,365 WARNING 404 https://egov.kz/cms/ru/services/agri398_pass_msh
+2026-07-10 12:21:31,233 WARNING 404 https://egov.kz/cms/ru/services/agripass406-10_msh
+2026-07-10 12:21:33,386 WARNING empty parse for https://egov.kz/cms/ru/services/civil_aviation/291_pass
+2026-07-10 12:21:35,259 WARNING 404 https://egov.kz/cms/ru/services/nuclear_energy/pass_me449-3
+2026-07-10 12:21:37,270 WARNING 404 https://egov.kz/cms/ru/services/agripass_628_msh
+2026-07-10 12:21:39,453 WARNING empty parse for https://egov.kz/cms/ru/services/ecology/pass060_mf
+2026-07-10 12:21:41,749 WARNING empty parse for https://egov.kz/cms/ru/services/information_systems/pass632_mic
+2026-07-10 12:21:44,557 WARNING 404 https://egov.kz/cms/ru/services/agri400_pass_msh
+2026-07-10 12:21:46,972 WARNING 404 https://egov.kz/cms/ru/services/nuclear_energy/pass449-2_ME
+2026-07-10 12:21:48,607 WARNING 404 https://egov.kz/cms/ru/services/agripass095_msh
+2026-07-10 12:21:49,890 WARNING empty parse for https://egov.kz/cms/ru/services/guardianship/pass79_mon
+2026-07-10 12:21:51,508 WARNING empty parse for https://egov.kz/cms/ru/services/copyright/pass070_mu
+2026-07-10 12:21:53,389 WARNING empty parse for https://egov.kz/cms/ru/services/sport_for_citizens/pass73-3_mks
+2026-07-10 12:21:54,826 WARNING empty parse for https://egov.kz/cms/ru/services/citizen_and_the_government/e_app
+2026-07-10 12:21:56,894 WARNING 404 https://egov.kz/cms/ru/services/epay033_gp
+2026-07-10 12:22:41,693 INFO progress lang=ru 725/840
+2026-07-10 12:22:57,850 WARNING 404 https://egov.kz/cms/ru/services/pass_Ijetisu
+2026-07-10 12:23:13,346 WARNING 404 https://egov.kz/cms/ru/services/pass_cloudEDS
+2026-07-10 12:23:25,198 INFO progress lang=ru 750/840
+2026-07-10 12:23:36,801 WARNING 404 https://egov.kz/cms/ru/services/pass_mvd
+2026-07-10 12:23:40,380 WARNING 404 https://egov.kz/cms/ru/services/pass_cloud_remoteEDS
+2026-07-10 12:23:46,990 WARNING 404 https://egov.kz/cms/ru/services/pass00603007-1_m
+2026-07-10 12:24:06,870 INFO progress lang=ru 775/840
+2026-07-10 12:24:20,272 WARNING 404 https://egov.kz/cms/ru/services/pass497_mon
+2026-07-10 12:24:23,731 WARNING 404 https://egov.kz/cms/ru/services/pass_mint618
+2026-07-10 12:24:34,166 WARNING 404 https://egov.kz/cms/ru/services/pass2024_mne
+2026-07-10 12:24:51,176 INFO progress lang=ru 800/840
+2026-07-10 12:25:28,082 WARNING 404 https://egov.kz/cms/ru/services/pass2024_mne
+2026-07-10 12:25:42,143 INFO progress lang=ru 825/840
+2026-07-10 12:26:08,704 INFO === lang=kk services=841 ===
+2026-07-10 12:26:10,410 WARNING 404 https://egov.kz/cms/kk/services/pass550_adgs
+2026-07-10 12:26:12,603 WARNING 404 https://egov.kz/cms/kk/services/pass163-2_mz
+2026-07-10 12:26:14,380 WARNING 404 https://egov.kz/cms/kk/services/pass43_mks
+2026-07-10 12:27:05,541 INFO progress lang=kk 125/841
+2026-07-10 12:27:38,785 WARNING 404 https://egov.kz/cms/kk/services/pass095_msh
+2026-07-10 12:27:55,483 INFO progress lang=kk 150/841
+2026-07-10 12:28:48,402 INFO progress lang=kk 175/841
+2026-07-10 12:29:37,771 INFO progress lang=kk 200/841
+2026-07-10 12:30:28,524 INFO progress lang=kk 225/841
+2026-07-10 12:31:22,142 INFO progress lang=kk 250/841
+2026-07-10 12:32:18,387 INFO progress lang=kk 275/841
+2026-07-10 12:33:06,713 INFO progress lang=kk 300/841
+2026-07-10 12:34:00,235 INFO progress lang=kk 325/841
+2026-07-10 12:34:48,511 INFO progress lang=kk 350/841
+2026-07-10 12:35:41,752 INFO progress lang=kk 375/841
+2026-07-10 12:36:21,140 WARNING 404 https://egov.kz/cms/kk/services/pass086_mtk
+2026-07-10 12:36:35,112 INFO progress lang=kk 400/841
+2026-07-10 12:37:18,228 WARNING 404 https://egov.kz/cms/kk/services/pass305_miir
+2026-07-10 12:37:27,905 INFO progress lang=kk 425/841
+2026-07-10 12:37:35,378 WARNING 404 https://egov.kz/cms/kk/services/pass_608_mks
+2026-07-10 12:38:16,179 INFO progress lang=kk 450/841
+2026-07-10 12:39:06,006 INFO progress lang=kk 475/841
+2026-07-10 12:39:56,906 INFO progress lang=kk 500/841
+2026-07-10 12:40:52,893 INFO progress lang=kk 525/841
+2026-07-10 12:41:44,046 INFO progress lang=kk 550/841
+2026-07-10 12:42:33,485 WARNING 404 https://egov.kz/cms/kk/services/pass_350_msh
+2026-07-10 12:42:39,248 INFO progress lang=kk 575/841
+2026-07-10 12:43:32,703 INFO progress lang=kk 600/841
+2026-07-10 12:43:40,305 WARNING 404 https://egov.kz/cms/kk/services/pass_me449-3
+2026-07-10 12:44:20,708 WARNING 404 https://egov.kz/cms/kk/services/info_zalog_reestr
+2026-07-10 12:44:23,292 INFO progress lang=kk 625/841
+2026-07-10 12:45:16,744 INFO progress lang=kk 650/841
+2026-07-10 12:45:26,434 WARNING 404 https://egov.kz/cms/kk/services/epay035_gp
+2026-07-10 12:45:35,858 WARNING 404 https://egov.kz/cms/kk/services/epay032_gp
+2026-07-10 12:45:37,992 WARNING empty parse for https://egov.kz/cms/kk/services/water_transport/pass93_miir
+2026-07-10 12:45:41,646 WARNING empty parse for https://egov.kz/cms/kk/services/forestry/pass288_msh
+2026-07-10 12:45:43,816 WARNING 404 https://egov.kz/cms/kk/services/epay036_gp
+2026-07-10 12:45:47,708 WARNING 404 https://egov.kz/cms/kk/services/forestry/pass304_msh
+2026-07-10 12:45:49,675 WARNING 404 https://egov.kz/cms/kk/services/agripass_397_msh
+2026-07-10 12:46:02,039 INFO progress lang=kk 675/841
+2026-07-10 12:46:05,660 WARNING empty parse for https://egov.kz/cms/kk/services/guardianship/pass77_mon
+2026-07-10 12:46:09,932 WARNING empty parse for https://egov.kz/cms/kk/services/veterinary_control/pass406-4_msh
+2026-07-10 12:46:15,084 WARNING 404 https://egov.kz/cms/kk/services/ecology/322_pass_msh
+2026-07-10 12:46:19,133 WARNING 404 https://egov.kz/cms/kk/services/Transfer-of-the-child-children-for-upbringing-to-the-foster-family-and-the-appointment-of-payment-of-cash-for-their-maintenance-
+2026-07-10 12:46:19,149 WARNING empty parse for https://egov.kz/cms/kk/services/guardianship/pass62-4_mon
+2026-07-10 12:46:21,286 WARNING 404 https://egov.kz/cms/kk/services/agri398_pass_msh
+2026-07-10 12:46:22,901 WARNING 404 https://egov.kz/cms/kk/services/agripass406-10_msh
+2026-07-10 12:46:22,911 WARNING empty parse for https://egov.kz/cms/kk/services/civil_aviation/291_pass
+2026-07-10 12:46:25,122 WARNING 404 https://egov.kz/cms/kk/services/nuclear_energy/pass_me449-3
+2026-07-10 12:46:27,087 WARNING 404 https://egov.kz/cms/kk/services/agripass_628_msh
+2026-07-10 12:46:27,096 WARNING empty parse for https://egov.kz/cms/kk/services/ecology/pass060_mf
+2026-07-10 12:46:27,105 WARNING empty parse for https://egov.kz/cms/kk/services/information_systems/pass632_mic
+2026-07-10 12:46:29,086 WARNING 404 https://egov.kz/cms/kk/services/agri400_pass_msh
+2026-07-10 12:46:31,676 WARNING 404 https://egov.kz/cms/kk/services/nuclear_energy/pass449-2_ME
+2026-07-10 12:46:33,187 WARNING 404 https://egov.kz/cms/kk/services/agripass095_msh
+2026-07-10 12:46:33,199 WARNING empty parse for https://egov.kz/cms/kk/services/guardianship/pass79_mon
+2026-07-10 12:46:33,207 WARNING empty parse for https://egov.kz/cms/kk/services/copyright/pass070_mu
+2026-07-10 12:46:33,221 WARNING empty parse for https://egov.kz/cms/kk/services/sport_for_citizens/pass73-3_mks
+2026-07-10 12:46:33,234 WARNING empty parse for https://egov.kz/cms/kk/services/citizen_and_the_government/e_app
+2026-07-10 12:46:35,377 WARNING 404 https://egov.kz/cms/kk/services/epay033_gp
+2026-07-10 12:47:22,431 INFO progress lang=kk 725/841
+2026-07-10 12:47:45,357 WARNING 404 https://egov.kz/cms/kk/services/pass_Ijetisu
+2026-07-10 12:48:03,215 WARNING 404 https://egov.kz/cms/kk/services/pass_cloudEDS
+2026-07-10 12:48:14,565 INFO progress lang=kk 750/841
+2026-07-10 12:48:30,075 WARNING 404 https://egov.kz/cms/kk/services/pass_mvd
+2026-07-10 12:48:34,345 WARNING 404 https://egov.kz/cms/kk/services/pass_cloud_remoteEDS
+2026-07-10 12:48:43,180 WARNING 404 https://egov.kz/cms/kk/services/pass00603007-1_m
+2026-07-10 12:49:01,701 INFO progress lang=kk 775/841
+2026-07-10 12:49:18,851 WARNING 404 https://egov.kz/cms/kk/services/pass497_mon
+2026-07-10 12:49:21,785 WARNING 404 https://egov.kz/cms/kk/services/pass_mint618
+2026-07-10 12:49:35,013 WARNING 404 https://egov.kz/cms/kk/services/pass2024_mne
+2026-07-10 12:49:52,254 INFO progress lang=kk 800/841
+2026-07-10 12:50:32,377 WARNING 404 https://egov.kz/cms/kk/services/pass2024_mne
+2026-07-10 12:50:45,087 INFO progress lang=kk 825/841
+2026-07-10 12:51:20,576 INFO done; wrote 1390 new service records to /Users/makbuk/Downloads/small_llm_avatar-main/kz-legal-rag/data/processed/egov_services.jsonl
+2026-07-10 14:48:48,043 INFO sitemap yielded 1681 service URLs
+2026-07-10 14:48:48,043 INFO already processed: 0 records
+2026-07-10 14:48:48,043 INFO === lang=ru services=840 ===
+2026-07-10 14:48:49,878 WARNING 404 https://egov.kz/cms/ru/services/pass550_adgs
+2026-07-10 14:48:50,076 INFO progress lang=ru 25/840
+2026-07-10 14:48:51,964 WARNING 404 https://egov.kz/cms/ru/services/pass163-2_mz
+2026-07-10 14:48:52,087 INFO progress lang=ru 50/840
+2026-07-10 14:48:52,284 INFO progress lang=ru 75/840
+2026-07-10 14:48:53,718 WARNING 404 https://egov.kz/cms/ru/services/pass43_mks
+2026-07-10 14:48:54,025 INFO progress lang=ru 100/840
+2026-07-10 14:48:54,234 INFO progress lang=ru 125/840
+2026-07-10 14:48:56,332 WARNING 404 https://egov.kz/cms/ru/services/pass095_msh
+2026-07-10 14:48:56,420 INFO progress lang=ru 150/840
+2026-07-10 14:48:56,637 INFO progress lang=ru 175/840
+2026-07-10 14:48:56,837 INFO progress lang=ru 200/840
+2026-07-10 14:48:57,093 INFO progress lang=ru 225/840
+2026-07-10 14:48:57,360 INFO progress lang=ru 250/840
+2026-07-10 14:48:57,589 INFO progress lang=ru 275/840
+2026-07-10 14:48:57,837 INFO progress lang=ru 300/840
+2026-07-10 14:48:58,068 INFO progress lang=ru 325/840
+2026-07-10 14:48:58,431 INFO progress lang=ru 350/840
+2026-07-10 14:48:58,690 INFO progress lang=ru 375/840
+2026-07-10 14:49:01,081 WARNING 404 https://egov.kz/cms/ru/services/pass086_mtk
+2026-07-10 14:49:01,159 INFO progress lang=ru 400/840
+2026-07-10 14:49:03,520 WARNING 404 https://egov.kz/cms/ru/services/pass305_miir
+2026-07-10 14:49:03,589 INFO progress lang=ru 425/840
+2026-07-10 14:49:05,804 WARNING 404 https://egov.kz/cms/ru/services/pass_608_mks
+2026-07-10 14:49:06,002 INFO progress lang=ru 450/840
+2026-07-10 14:49:06,207 INFO progress lang=ru 475/840
+2026-07-10 14:49:06,415 INFO progress lang=ru 500/840
+2026-07-10 14:49:06,604 INFO progress lang=ru 525/840
+2026-07-10 14:49:06,812 INFO progress lang=ru 550/840
+2026-07-10 14:49:08,532 WARNING 404 https://egov.kz/cms/ru/services/pass_350_msh
+2026-07-10 14:49:08,569 INFO progress lang=ru 575/840
+2026-07-10 14:49:08,759 INFO progress lang=ru 600/840
+2026-07-10 14:49:10,497 WARNING 404 https://egov.kz/cms/ru/services/pass_me449-3
+2026-07-10 14:49:12,732 WARNING 404 https://egov.kz/cms/ru/services/info_zalog_reestr
+2026-07-10 14:49:12,750 INFO progress lang=ru 625/840
+2026-07-10 14:49:12,944 INFO progress lang=ru 650/840
+2026-07-10 14:49:14,868 WARNING 404 https://egov.kz/cms/ru/services/epay035_gp
+2026-07-10 14:49:16,844 WARNING 404 https://egov.kz/cms/ru/services/epay032_gp
+2026-07-10 14:49:16,862 WARNING empty parse for https://egov.kz/cms/ru/services/water_transport/pass93_miir
+2026-07-10 14:49:16,886 WARNING empty parse for https://egov.kz/cms/ru/services/forestry/pass288_msh
+2026-07-10 14:49:18,951 WARNING 404 https://egov.kz/cms/ru/services/epay036_gp
+2026-07-10 14:49:21,353 WARNING 404 https://egov.kz/cms/ru/services/forestry/pass304_msh
+2026-07-10 14:49:23,453 WARNING 404 https://egov.kz/cms/ru/services/agripass_397_msh
+2026-07-10 14:49:23,520 INFO progress lang=ru 675/840
+2026-07-10 14:49:23,537 WARNING empty parse for https://egov.kz/cms/ru/services/guardianship/pass77_mon
+2026-07-10 14:49:23,556 WARNING empty parse for https://egov.kz/cms/ru/services/veterinary_control/pass406-4_msh
+2026-07-10 14:49:25,278 WARNING 404 https://egov.kz/cms/ru/services/ecology/322_pass_msh
+2026-07-10 14:49:27,185 WARNING 404 https://egov.kz/cms/ru/services/Farmacevtikalyk-onimge-sertifikat-beru
+2026-07-10 14:49:29,003 WARNING 404 https://egov.kz/cms/ru/services/Transfer-of-the-child-children-for-upbringing-to-the-foster-family-and-the-appointment-of-payment-of-cash-for-their-maintenance-
+2026-07-10 14:49:29,013 WARNING empty parse for https://egov.kz/cms/ru/services/guardianship/pass62-4_mon
+2026-07-10 14:49:31,597 WARNING 404 https://egov.kz/cms/ru/services/agri398_pass_msh
+2026-07-10 14:49:32,815 WARNING 404 https://egov.kz/cms/ru/services/agripass406-10_msh
+2026-07-10 14:49:32,828 WARNING empty parse for https://egov.kz/cms/ru/services/civil_aviation/291_pass
+2026-07-10 14:49:34,889 WARNING 404 https://egov.kz/cms/ru/services/nuclear_energy/pass_me449-3
+2026-07-10 14:49:36,804 WARNING 404 https://egov.kz/cms/ru/services/agripass_628_msh
+2026-07-10 14:49:36,814 WARNING empty parse for https://egov.kz/cms/ru/services/ecology/pass060_mf
+2026-07-10 14:49:36,824 WARNING empty parse for https://egov.kz/cms/ru/services/information_systems/pass632_mic
+2026-07-10 14:49:38,894 WARNING 404 https://egov.kz/cms/ru/services/agri400_pass_msh
+2026-07-10 14:49:40,484 WARNING 404 https://egov.kz/cms/ru/services/nuclear_energy/pass449-2_ME
+2026-07-10 14:49:42,431 WARNING 404 https://egov.kz/cms/ru/services/agripass095_msh
+2026-07-10 14:49:42,442 WARNING empty parse for https://egov.kz/cms/ru/services/guardianship/pass79_mon
+2026-07-10 14:49:42,451 WARNING empty parse for https://egov.kz/cms/ru/services/copyright/pass070_mu
+2026-07-10 14:49:42,464 WARNING empty parse for https://egov.kz/cms/ru/services/sport_for_citizens/pass73-3_mks
+2026-07-10 14:49:42,472 WARNING empty parse for https://egov.kz/cms/ru/services/citizen_and_the_government/e_app
+2026-07-10 14:49:44,222 WARNING 404 https://egov.kz/cms/ru/services/epay033_gp
+2026-07-10 14:49:44,441 INFO progress lang=ru 725/840
+2026-07-10 14:49:45,982 WARNING 404 https://egov.kz/cms/ru/services/pass_Ijetisu
+2026-07-10 14:49:47,630 WARNING 404 https://egov.kz/cms/ru/services/pass_cloudEDS
+2026-07-10 14:49:47,694 INFO progress lang=ru 750/840
+2026-07-10 14:49:49,553 WARNING 404 https://egov.kz/cms/ru/services/pass_mvd
+2026-07-10 14:49:51,578 WARNING 404 https://egov.kz/cms/ru/services/pass_cloud_remoteEDS
+2026-07-10 14:49:53,305 WARNING 404 https://egov.kz/cms/ru/services/pass00603007-1_m
+2026-07-10 14:49:53,411 INFO progress lang=ru 775/840
+2026-07-10 14:49:55,022 WARNING 404 https://egov.kz/cms/ru/services/pass497_mon
+2026-07-10 14:49:57,092 WARNING 404 https://egov.kz/cms/ru/services/pass_mint618
+2026-07-10 14:49:59,118 WARNING 404 https://egov.kz/cms/ru/services/pass2024_mne
+2026-07-10 14:49:59,220 INFO progress lang=ru 800/840
+2026-07-10 14:50:01,023 WARNING 404 https://egov.kz/cms/ru/services/pass2024_mne
+2026-07-10 14:50:01,097 INFO progress lang=ru 825/840
+2026-07-10 14:50:01,230 INFO === lang=kk services=841 ===
+2026-07-10 14:50:03,179 WARNING 404 https://egov.kz/cms/kk/services/pass550_adgs
+2026-07-10 14:50:03,376 INFO progress lang=kk 25/841
+2026-07-10 14:50:05,397 WARNING 404 https://egov.kz/cms/kk/services/pass163-2_mz
+2026-07-10 14:50:05,513 INFO progress lang=kk 50/841
+2026-07-10 14:50:05,727 INFO progress lang=kk 75/841
+2026-07-10 14:50:07,793 WARNING 404 https://egov.kz/cms/kk/services/pass43_mks
+2026-07-10 14:50:08,100 INFO progress lang=kk 100/841
+2026-07-10 14:50:08,315 INFO progress lang=kk 125/841
+2026-07-10 14:50:10,502 WARNING 404 https://egov.kz/cms/kk/services/pass095_msh
+2026-07-10 14:50:10,612 INFO progress lang=kk 150/841
+2026-07-10 14:50:10,815 INFO progress lang=kk 175/841
+2026-07-10 14:50:11,011 INFO progress lang=kk 200/841
+2026-07-10 14:50:11,219 INFO progress lang=kk 225/841
+2026-07-10 14:50:11,430 INFO progress lang=kk 250/841
+2026-07-10 14:50:11,629 INFO progress lang=kk 275/841
+2026-07-10 14:50:11,831 INFO progress lang=kk 300/841
+2026-07-10 14:50:12,025 INFO progress lang=kk 325/841
+2026-07-10 14:50:12,223 INFO progress lang=kk 350/841
+2026-07-10 14:50:12,437 INFO progress lang=kk 375/841
+2026-07-10 14:50:13,745 WARNING 404 https://egov.kz/cms/kk/services/pass086_mtk
+2026-07-10 14:50:13,797 INFO progress lang=kk 400/841
+2026-07-10 14:50:15,821 WARNING 404 https://egov.kz/cms/kk/services/pass305_miir
+2026-07-10 14:50:15,877 INFO progress lang=kk 425/841
+2026-07-10 14:50:17,590 WARNING 404 https://egov.kz/cms/kk/services/pass_608_mks
+2026-07-10 14:50:17,755 INFO progress lang=kk 450/841
+2026-07-10 14:50:17,954 INFO progress lang=kk 475/841
+2026-07-10 14:50:18,148 INFO progress lang=kk 500/841
+2026-07-10 14:50:18,330 INFO progress lang=kk 525/841
+2026-07-10 14:50:18,530 INFO progress lang=kk 550/841
+2026-07-10 14:50:20,734 WARNING 404 https://egov.kz/cms/kk/services/pass_350_msh
+2026-07-10 14:50:20,776 INFO progress lang=kk 575/841
+2026-07-10 14:50:21,118 INFO progress lang=kk 600/841
+2026-07-10 14:50:23,268 WARNING 404 https://egov.kz/cms/kk/services/pass_me449-3
+2026-07-10 14:50:26,075 WARNING 404 https://egov.kz/cms/kk/services/info_zalog_reestr
+2026-07-10 14:50:26,089 INFO progress lang=kk 625/841
+2026-07-10 14:50:26,318 INFO progress lang=kk 650/841
+2026-07-10 14:50:28,225 WARNING 404 https://egov.kz/cms/kk/services/epay035_gp
+2026-07-10 14:50:29,805 WARNING 404 https://egov.kz/cms/kk/services/epay032_gp
+2026-07-10 14:50:29,830 WARNING empty parse for https://egov.kz/cms/kk/services/water_transport/pass93_miir
+2026-07-10 14:50:29,860 WARNING empty parse for https://egov.kz/cms/kk/services/forestry/pass288_msh
+2026-07-10 14:50:31,579 WARNING 404 https://egov.kz/cms/kk/services/epay036_gp
+2026-07-10 14:50:33,417 WARNING 404 https://egov.kz/cms/kk/services/forestry/pass304_msh
+2026-07-10 14:50:35,256 WARNING 404 https://egov.kz/cms/kk/services/agripass_397_msh
+2026-07-10 14:50:35,321 INFO progress lang=kk 675/841
+2026-07-10 14:50:35,346 WARNING empty parse for https://egov.kz/cms/kk/services/guardianship/pass77_mon
+2026-07-10 14:50:35,368 WARNING empty parse for https://egov.kz/cms/kk/services/veterinary_control/pass406-4_msh
+2026-07-10 14:50:37,347 WARNING 404 https://egov.kz/cms/kk/services/ecology/322_pass_msh
+2026-07-10 14:50:39,415 WARNING 404 https://egov.kz/cms/kk/services/Transfer-of-the-child-children-for-upbringing-to-the-foster-family-and-the-appointment-of-payment-of-cash-for-their-maintenance-
+2026-07-10 14:50:39,429 WARNING empty parse for https://egov.kz/cms/kk/services/guardianship/pass62-4_mon
+2026-07-10 14:50:41,619 WARNING 404 https://egov.kz/cms/kk/services/agri398_pass_msh
+2026-07-10 14:50:43,384 WARNING 404 https://egov.kz/cms/kk/services/agripass406-10_msh
+2026-07-10 14:50:43,398 WARNING empty parse for https://egov.kz/cms/kk/services/civil_aviation/291_pass
+2026-07-10 14:50:45,183 WARNING 404 https://egov.kz/cms/kk/services/nuclear_energy/pass_me449-3
+2026-07-10 14:50:47,378 WARNING 404 https://egov.kz/cms/kk/services/agripass_628_msh
+2026-07-10 14:50:47,393 WARNING empty parse for https://egov.kz/cms/kk/services/ecology/pass060_mf
+2026-07-10 14:50:47,402 WARNING empty parse for https://egov.kz/cms/kk/services/information_systems/pass632_mic
+2026-07-10 14:50:49,689 WARNING 404 https://egov.kz/cms/kk/services/agri400_pass_msh
+2026-07-10 14:50:51,618 WARNING 404 https://egov.kz/cms/kk/services/nuclear_energy/pass449-2_ME
+2026-07-10 14:50:53,350 WARNING 404 https://egov.kz/cms/kk/services/agripass095_msh
+2026-07-10 14:50:53,367 WARNING empty parse for https://egov.kz/cms/kk/services/guardianship/pass79_mon
+2026-07-10 14:50:53,376 WARNING empty parse for https://egov.kz/cms/kk/services/copyright/pass070_mu
+2026-07-10 14:50:53,389 WARNING empty parse for https://egov.kz/cms/kk/services/sport_for_citizens/pass73-3_mks
+2026-07-10 14:50:53,396 WARNING empty parse for https://egov.kz/cms/kk/services/citizen_and_the_government/e_app
+2026-07-10 14:50:55,198 WARNING 404 https://egov.kz/cms/kk/services/epay033_gp
+2026-07-10 14:50:55,417 INFO progress lang=kk 725/841
+2026-07-10 14:50:57,343 WARNING 404 https://egov.kz/cms/kk/services/pass_Ijetisu
+2026-07-10 14:50:59,491 WARNING 404 https://egov.kz/cms/kk/services/pass_cloudEDS
+2026-07-10 14:50:59,550 INFO progress lang=kk 750/841
+2026-07-10 14:51:00,913 WARNING 404 https://egov.kz/cms/kk/services/pass_mvd
+2026-07-10 14:51:02,451 WARNING 404 https://egov.kz/cms/kk/services/pass_cloud_remoteEDS
+2026-07-10 14:51:03,830 WARNING 404 https://egov.kz/cms/kk/services/pass00603007-1_m
+2026-07-10 14:51:03,995 INFO progress lang=kk 775/841
+2026-07-10 14:51:06,148 WARNING 404 https://egov.kz/cms/kk/services/pass497_mon
+2026-07-10 14:51:08,297 WARNING 404 https://egov.kz/cms/kk/services/pass_mint618
+2026-07-10 14:51:10,298 WARNING 404 https://egov.kz/cms/kk/services/pass2024_mne
+2026-07-10 14:51:10,392 INFO progress lang=kk 800/841
+2026-07-10 14:51:12,520 WARNING 404 https://egov.kz/cms/kk/services/pass2024_mne
+2026-07-10 14:51:12,584 INFO progress lang=kk 825/841
+2026-07-10 14:51:12,707 INFO done; wrote 1584 new service records to /Users/makbuk/Downloads/small_llm_avatar-main/kz-legal-rag/data/processed/egov_services.jsonl

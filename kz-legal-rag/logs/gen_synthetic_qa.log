@@ -1,0 +1,49 @@
+2026-07-10 12:08:00,057 INFO existing QA hashes: 9
+2026-07-10 12:08:00,135 INFO progress: 500 articles, 754 QA written
+2026-07-10 12:08:00,203 INFO progress: 1000 articles, 1475 QA written
+2026-07-10 12:08:00,311 INFO progress: 1500 articles, 2257 QA written
+2026-07-10 12:08:00,477 INFO progress: 2000 articles, 3063 QA written
+2026-07-10 12:08:00,609 INFO progress: 2500 articles, 3832 QA written
+2026-07-10 12:08:00,712 INFO progress: 3000 articles, 4724 QA written
+2026-07-10 12:08:00,828 INFO progress: 3500 articles, 5619 QA written
+2026-07-10 12:08:00,944 INFO progress: 4000 articles, 6521 QA written
+2026-07-10 12:08:01,080 INFO progress: 4500 articles, 7316 QA written
+2026-07-10 12:08:01,173 INFO progress: 5000 articles, 8104 QA written
+2026-07-10 12:08:01,242 INFO progress: 5500 articles, 8762 QA written
+2026-07-10 12:08:01,308 INFO progress: 6000 articles, 9367 QA written
+2026-07-10 12:08:01,416 INFO progress: 6500 articles, 10103 QA written
+2026-07-10 12:08:01,571 INFO progress: 7000 articles, 10897 QA written
+2026-07-10 12:08:01,686 INFO progress: 7500 articles, 11668 QA written
+2026-07-10 12:08:01,774 INFO progress: 8000 articles, 12556 QA written
+2026-07-10 12:08:01,880 INFO progress: 8500 articles, 13363 QA written
+2026-07-10 12:08:01,996 INFO progress: 9000 articles, 14073 QA written
+2026-07-10 12:08:02,120 INFO progress: 9500 articles, 14829 QA written
+2026-07-10 12:08:02,211 INFO progress: 10000 articles, 15545 QA written
+2026-07-10 12:08:02,237 INFO done; 10164 articles processed, 15781 new QA pairs written to /Users/makbuk/Downloads/small_llm_avatar-main/kz-legal-rag/data/processed/qa_pairs.jsonl
+2026-07-10 13:02:39,853 INFO laws.jsonl annotated: 9858 active, 306 repealed
+2026-07-10 13:02:39,940 INFO purged 15781 existing synthetic rows from qa_pairs.jsonl
+2026-07-10 13:02:40,130 INFO progress: 1000 articles, 11 skipped repealed, 1066 written
+2026-07-10 13:02:40,546 INFO progress: 2000 articles, 19 skipped repealed, 2232 written
+2026-07-10 13:02:40,883 INFO progress: 3000 articles, 69 skipped repealed, 3595 written
+2026-07-10 13:02:41,517 INFO progress: 5000 articles, 154 skipped repealed, 6196 written
+2026-07-10 13:02:41,825 INFO progress: 6000 articles, 161 skipped repealed, 7198 written
+2026-07-10 13:02:42,598 INFO progress: 7000 articles, 168 skipped repealed, 8224 written
+2026-07-10 13:02:43,165 INFO progress: 8000 articles, 221 skipped repealed, 9206 written
+2026-07-10 13:02:43,706 INFO progress: 9000 articles, 268 skipped repealed, 10587 written
+2026-07-10 13:02:44,254 INFO progress: 10000 articles, 306 skipped repealed, 11586 written
+2026-07-10 13:02:44,307 INFO done: 10164 articles, 306 skipped repealed, 11753 QA written
+2026-07-10 13:02:44,307 INFO per-category counts: {'catchall': 9858, 'deadline': 422, 'procedure': 221, 'penalty': 1231, 'documents': 21}
+2026-07-10 14:59:16,336 INFO laws.jsonl annotated: 9858 active, 306 repealed
+2026-07-10 14:59:16,405 INFO purged 11753 existing synthetic rows from qa_pairs.jsonl
+2026-07-10 14:59:16,656 INFO progress: 1000 articles, 17 skipped repealed, 1037 written
+2026-07-10 14:59:16,870 INFO progress: 2000 articles, 20 skipped repealed, 2075 written
+2026-07-10 14:59:17,299 INFO progress: 3000 articles, 33 skipped repealed, 3182 written
+2026-07-10 14:59:17,938 INFO progress: 4000 articles, 33 skipped repealed, 4312 written
+2026-07-10 14:59:18,494 INFO progress: 5000 articles, 64 skipped repealed, 5504 written
+2026-07-10 14:59:18,890 INFO progress: 6000 articles, 121 skipped repealed, 6665 written
+2026-07-10 14:59:19,312 INFO progress: 7000 articles, 174 skipped repealed, 7921 written
+2026-07-10 14:59:19,705 INFO progress: 8000 articles, 238 skipped repealed, 9445 written
+2026-07-10 14:59:20,292 INFO progress: 9000 articles, 280 skipped repealed, 10486 written
+2026-07-10 14:59:20,607 INFO progress: 10000 articles, 301 skipped repealed, 11582 written
+2026-07-10 14:59:20,701 INFO done: 10164 articles, 306 skipped repealed, 11753 QA written
+2026-07-10 14:59:20,701 INFO per-category counts: {'catchall': 9858, 'deadline': 422, 'procedure': 221, 'penalty': 1231, 'documents': 21}
