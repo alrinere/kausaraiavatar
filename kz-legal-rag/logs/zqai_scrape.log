@@ -1,9 +1,0 @@
-2026-07-10 11:42:03,336 INFO existing QA records: 0
-2026-07-10 11:42:07,646 INFO probe https://zqai.kz/api/questions?lang=ru -> 404 (endpoint absent)
-2026-07-10 11:42:09,488 INFO probe https://zqai.kz/api/questions?lang=kk -> 404 (endpoint absent)
-2026-07-10 11:42:09,488 WARNING zqai.kz /questions endpoint is not exposed; falling back to /api/news
-2026-07-10 11:42:09,489 INFO GET https://zqai.kz/api/news?limit=500&lang=ru
-2026-07-10 11:42:11,321 INFO news ru -> 5 items
-2026-07-10 11:42:11,321 INFO GET https://zqai.kz/api/news?limit=500&lang=kk
-2026-07-10 11:42:13,338 INFO news kk -> 4 items
-2026-07-10 11:42:13,339 INFO done; wrote 9 new QA records to /Users/makbuk/Downloads/small_llm_avatar-main/kz-legal-rag/data/processed/qa_pairs.jsonl
